@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Bed Utilization Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+<header>
+    <h1>Hospital Bed Utilization Prediction</h1>
+    <p>Predict hospital bed occupancy using Machine Learning</p>
+    <a href="/home">Home</a>
+</header>
+
+<section class="container">
+    <h2>Enter Hospital Details</h2>
+
+    <form class="prediction-form">
+        <label>Total Beds</label>
+        <input type="number" id="total_beds" required>
+
+        <label>Daily Admissions</label>
+        <input type="number" id="daily_admissions" required>
+
+        <label>Daily Discharges</label>
+        <input type="number" id="daily_discharges" required>
+
+        <label>ICU Patients</label>
+        <input type="number" id="icu_patients" required>
+
+        <label>Previous Day Utilization</label>
+        <input type="number" id="prev_utilization" required>
+
+        <label>Weekend Flag</label>
+        <input type="number" id="weekend" required>
+
+        
+        <button type="button" onclick="predict()">Predict Utilization</button>
+    </form>
+
+    <div class="result">
+        <h3 id="resultl">--%</h3>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Hospital Bed Utilization Prediction | ML Project</p>
+</footer>
+
+</body>
+</html>
